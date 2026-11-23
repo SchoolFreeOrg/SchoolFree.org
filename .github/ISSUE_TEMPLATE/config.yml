@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 举报评论或评分
+  - name: 匿名反馈
+    url: https://schoolfree.org/feedback
+    about: 不想暴露 GitHub 账号？在网站上匿名提交。
+  - name: 举报评论、回复或问答
     url: https://schoolfree.org/
     about: 请在网站对应内容旁边点「举报」，匿名且处理更快。
+  - name: 闲聊、提问、分享
+    url: https://github.com/SchoolFreeOrg/SchoolFree.org/discussions
+    about: 不是问题或纠错的话，来 Discussions。

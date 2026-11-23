@@ -4,7 +4,7 @@ labels: ["网站问题"]
 body:
   - type: markdown
     attributes:
-      value: 这里的内容公开可见。请不要写个人信息，截图请打码。安全漏洞请走 Security 页面私下报告。
+      value: 这里的内容公开可见。请不要写个人信息，截图请打码。安全漏洞请看 SECURITY.md，私下报告。
   - type: input
     id: url
     attributes:
