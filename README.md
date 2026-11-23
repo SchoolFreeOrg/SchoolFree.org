@@ -7,9 +7,6 @@
 [![网站](https://img.shields.io/website?url=https%3A%2F%2Fschoolfree.org&label=schoolfree.org&up_message=%E5%9C%A8%E7%BA%BF&down_message=%E7%A6%BB%E7%BA%BF)](https://schoolfree.org)
 [![Issues](https://img.shields.io/github/issues/SchoolFreeOrg/SchoolFree.org?label=issues)](https://github.com/SchoolFreeOrg/SchoolFree.org/issues)
 [![Discussions](https://img.shields.io/github/discussions/SchoolFreeOrg/SchoolFree.org?label=discussions)](https://github.com/SchoolFreeOrg/SchoolFree.org/discussions)
-[![匿名](https://img.shields.io/badge/%E8%AF%84%E5%88%86%E4%B8%8E%E8%AF%84%E8%AE%BA-%E5%8C%BF%E5%90%8D-6f42c1)](#隐私)
-[![爬虫与 AI Agent](https://img.shields.io/badge/%E7%88%AC%E8%99%AB%E4%B8%8E%20AI%20Agent-%E6%AC%A2%E8%BF%8E-2ea44f)](#爬虫与-ai-agent)
-[![PoW](https://img.shields.io/badge/%E5%86%99%E5%85%A5-%E5%90%83%20PoW-orange)](#防御)
 
 </div>
 
@@ -19,8 +16,6 @@
 
 SchoolFree 把全国五万多所学校放在一张地图上，由在校生和毕业生匿名打分、评论，得出每所学校的「自由指数」：作息放假、校服发型、手机管控、言论自由、师生关系、乱收费……学校到底管得多严，让亲历者来说。
 
-原站（schoolfree.cn）的源码已经丢失。现在的网站依据互联网档案库里的存档，把原站的界面和交互复原出来，再重新搭建了后端。
-
 > 本仓库**不含网站源码**，只用来收集反馈和讨论。
 
 ## 网站上有什么
@@ -28,8 +23,8 @@ SchoolFree 把全国五万多所学校放在一张地图上，由在校生和毕
 - **地图**：每所学校一个点，颜色代表自由指数；可以缩放、搜索，按自由档位高亮。
 - **学校列表与排行**：按自由档位、省份筛选，按分数高低、评价数、名称排序；另有城市排行和省份排行（按已评价学校的平均自由指数）。
 - **学校详情**：综合自由指数和四项分项分，每道题的平均答案和选项分布；最近评论，另有单独的评论页和问答页。
-- **评分**：一份问卷，匿名提交（计分规则确定前暂未开放）。
-- **评论与问答**：可以回复，可以举报。
+- **评分**：一份问卷，匿名提交。
+- **评论与问答**：可以回复或举报。
 - **提交学校**：地图上没有的学校可以补充，经审核后上线。
 - **数据统计**：网站整体的公开统计。
 
@@ -40,12 +35,6 @@ SchoolFree 把全国五万多所学校放在一张地图上，由在校生和毕
 - 评论里出现电话、身份证号等个人信息会被拦下；发现泄露他人信息的内容，请点「举报」。
 
 ## 防御
-
-原站曾受到攻击，所以新站有一套分级防御：
-
-- 平时，每次评分、评论时，浏览器会在后台算一小道数学题（工作量证明，PoW），几秒钟就完成，正常使用感觉不到；批量刷票的成本则会高很多。
-- 流量异常时，自动升级：打开页面前先过一次浏览器挑战；再严重时，写入还要通过人机验证。
-- 风头过去后自动降级。
 
 想看看 PoW 长什么样？网站上有个「我要吃 PoW」的体验页。
 
