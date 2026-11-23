@@ -1,0 +1,24 @@
+name: 学校资料纠错
+description: 学校名称、位置、类型等资料有误或缺失
+labels: ["资料纠错"]
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容公开可见。请只写学校的公开资料，不要写任何人的个人信息。
+  - type: input
+    id: url
+    attributes:
+      label: 学校页面地址（没有的话写学校全称和所在地区）
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: 哪里不对，应该是什么
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据（可选）
+      description: 例如学校官网、地图链接。

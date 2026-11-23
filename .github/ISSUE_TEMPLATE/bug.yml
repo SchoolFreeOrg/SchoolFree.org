@@ -1,0 +1,24 @@
+name: 网站问题
+description: 页面打不开、显示错误、功能不正常
+labels: ["网站问题"]
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容公开可见。请不要写个人信息，截图请打码。安全漏洞请走 Security 页面私下报告。
+  - type: input
+    id: url
+    attributes:
+      label: 出问题的页面地址
+      placeholder: https://schoolfree.org/...
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 你做了什么操作，看到了什么，原本期望看到什么。
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 设备和浏览器
+      placeholder: 例如 iPhone Safari、Windows Chrome
